@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Mahi</title>
+<style>
+:root{--bg:#141a33;--ink:#f3f1ff;--muted:#a9b0d6;--peach:#ff9d8a;--aqua:#6ee7d0;--violet:#9b8cff;--line:rgba(255,255,255,.14)}
+*{box-sizing:border-box;margin:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);min-height:100vh;display:grid;place-items:center;padding:24px;text-align:center;
+background:radial-gradient(500px 400px at 15% 10%,rgba(155,140,255,.35),transparent 60%),radial-gradient(500px 400px at 85% 90%,rgba(255,157,138,.25),transparent 60%),var(--bg)}
+.code{font-size:clamp(5rem,22vw,10rem);font-weight:800;line-height:1;letter-spacing:-.04em;background:linear-gradient(100deg,var(--peach),var(--violet),var(--aqua));-webkit-background-clip:text;background-clip:text;color:transparent}
+h1{font-size:1.6rem;margin:6px 0 10px}
+p{color:var(--muted);max-width:40ch;margin:0 auto 22px}
+.term{display:inline-block;text-align:left;font:500 .9rem/1.7 ui-monospace,Menlo,monospace;background:rgba(10,13,30,.7);border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin-bottom:26px}
+.pk{color:var(--peach)}.bad{color:var(--aqua)}
+.btn{display:inline-block;padding:12px 26px;border-radius:999px;background:var(--peach);color:#2a1620;font-weight:700;text-decoration:none;box-shadow:0 10px 28px -8px var(--peach);transition:transform .18s}
+.btn:hover{transform:translateY(-3px)}
+.btn:focus-visible{outline:3px solid var(--aqua);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <div class="code">404</div>
+  <h1>This page is not deployed</h1>
+  <p>The link may be broken or the page may have moved. Head back home and try again.</p>
+  <div class="term"><span class="pk">$</span> curl -I this-page<br><span class="bad">HTTP/1.1 404 Not Found</span></div><br>
+  <a class="btn" id="home" href="/">Back to home</a>
+</main>
+<script>
+if(location.protocol==="file:")document.getElementById("home").href="index.html";
+</script>
+</body>
+</html>
